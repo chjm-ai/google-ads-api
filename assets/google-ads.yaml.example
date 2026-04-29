@@ -1,0 +1,17 @@
+# Google Ads API 凭据模板
+# 复制为 google-ads.yaml（同目录）再编辑
+#
+# 获取方式：
+# - developer_token: Google Ads → 工具与设置 → API Center
+# - client_id / client_secret: https://console.cloud.google.com/
+#     创建项目 → OAuth 同意屏幕（选"外部"）→ 凭据 → 创建"OAuth 客户端 ID" → 桌面应用
+#     下载 JSON，里面有 client_id 和 client_secret
+# - refresh_token: 跑 scripts/get_refresh_token.py 获取
+# - login_customer_id: 如果账户挂在 MCC 下，填 MCC 的 10 位 ID（不带横线）；否则留空
+
+developer_token: "REPLACE_WITH_YOUR_DEVELOPER_TOKEN"
+client_id: "REPLACE_WITH_CLIENT_ID.apps.googleusercontent.com"
+client_secret: "REPLACE_WITH_CLIENT_SECRET"
+refresh_token: "REPLACE_AFTER_RUNNING_get_refresh_token.py"
+login_customer_id: "REPLACE_WITH_MCC_ID_OR_LEAVE_EMPTY"
+use_proto_plus: true
